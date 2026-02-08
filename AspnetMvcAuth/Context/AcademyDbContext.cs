@@ -10,4 +10,5 @@ public class AcademyDbContext : IdentityDbContext<ApplicationUser>
     {
     }
 
+    public DbSet<Product> Products => Set<Product>();
 }

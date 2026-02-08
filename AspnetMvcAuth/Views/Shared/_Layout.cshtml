@@ -31,6 +31,17 @@
                             </li>
                             }
                         </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Product" asp-action="Index">Products</a>
+                        </li>
+
+                        @if (User.Identity?.IsAuthenticated == true && User.IsInRole("Admin"))
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Product" asp-action="Create">Create Product</a>
+                            </li>
+                        }
+
                     </ul>
                 </div>
             </div>
